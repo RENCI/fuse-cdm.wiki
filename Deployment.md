@@ -27,5 +27,5 @@
   twine upload dist/*
   ```
   * Specify login details for PyPI. The username is `renci-txscience`.
-  * This will publish the package [here](https://pypi.org/project/fuse-cdm/)
+  * This will publish the package [here](https://pypi.org/project/fuse-cdm/).
 
